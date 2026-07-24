@@ -1,0 +1,21 @@
+[project]
+name = "inclusive-hire-regression"
+version = "0.1.0"
+description = "Inclusive Hire fair-salary regression model, notebook, and FastAPI prediction service."
+readme = "../README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.139.2",
+    "ipykernel>=7.3.0",
+    "joblib>=1.5.3",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.1",
+    "pandas>=3.0.5",
+    "pydantic>=2.13.4",
+    "python-multipart>=0.0.32",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.0",
+    "seaborn>=0.13.2",
+    "uvicorn[standard]>=0.51.0",
+]
